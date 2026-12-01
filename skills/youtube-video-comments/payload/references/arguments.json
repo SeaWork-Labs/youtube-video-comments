@@ -1,0 +1,100 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "video_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "视频ID",
+      "descriptionEn": "Video ID",
+      "example": "LuIL5JATZsc",
+      "schema": {
+        "type": "string",
+        "minLength": 11,
+        "maxLength": 11,
+        "description": "视频ID/Video ID",
+        "title": "Video Id"
+      }
+    },
+    {
+      "name": "language_code",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "语言代码（如zh-CN, en-US等）",
+      "descriptionEn": "Language code",
+      "example": "zh-CN",
+      "schema": {
+        "type": "string",
+        "description": "语言代码（如zh-CN, en-US等）/Language code",
+        "default": "zh-CN",
+        "title": "Language Code"
+      }
+    },
+    {
+      "name": "country_code",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "国家代码（如US, JP等）",
+      "descriptionEn": "Country code",
+      "example": "US",
+      "schema": {
+        "type": "string",
+        "description": "国家代码（如US, JP等）/Country code",
+        "default": "US",
+        "title": "Country Code"
+      }
+    },
+    {
+      "name": "sort_by",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "排序方式 | Sort by",
+      "descriptionEn": "排序方式 | Sort by",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "enum": [
+          "top",
+          "newest"
+        ],
+        "title": "CommentSortByAPI",
+        "description": "评论排序方式"
+      }
+    },
+    {
+      "name": "continuation_token",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "翻页令牌",
+      "descriptionEn": "Pagination token",
+      "example": "",
+      "schema": {
+        "type": "string",
+        "description": "翻页令牌/Pagination token",
+        "title": "Continuation Token"
+      }
+    },
+    {
+      "name": "need_format",
+      "in": "query",
+      "required": false,
+      "type": "boolean",
+      "descriptionZh": "是否需要清洗数据，提取关键内容，移除冗余数据",
+      "descriptionEn": "Whether to clean and format the data",
+      "example": "",
+      "schema": {
+        "type": "boolean",
+        "description": "是否需要清洗数据，提取关键内容，移除冗余数据/Whether to clean and format the data",
+        "default": true,
+        "title": "Need Format"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
